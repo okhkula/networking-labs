@@ -22,7 +22,7 @@ My lab work for **INT205 Fundamentals of Data Communications and Networking** (A
 
 ## 🔗 Related
 
-- [Final lab project — network and subnet design](https://github.com/okhkula/Fund.-of-data-comm.-and-network-course---Final-Lab-Project-)
+- [Final lab project — network and subnet design](https://github.com/okhkula/network-design-project)
 
 ## 📄 License
 
