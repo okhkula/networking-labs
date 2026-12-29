@@ -6,16 +6,14 @@ My lab work for **INT205 Fundamentals of Data Communications and Networking** (A
 
 ## 📚 Labs
 
-| Lab | Topic | Files |
-|-----|-------|-------|
-| 1–2 | Identifying IPv4 addresses (network vs host portions) | PDF, `.pkt` |
-| 3 | Basic switch configuration | PDF, `.pkt` |
-| 4 | Basic router configuration | PDF, `.pkt` |
-| 5 | Basic subnetting — calculating IPv4 subnets | PDF, `.pkt` |
-| 6 | Basic static route configuration | PDF, `.pkt` |
-| 7 | Basic RIP configuration | PDF, `.pkt` |
-
-Everything is in [`Fund. of data comm. and network - Labs/`](Fund.%20of%20data%20comm.%20and%20network%20-%20Labs).
+| Lab | Topic | Write-up | Topology |
+|-----|-------|----------|----------|
+| 1–2 | Identifying IPv4 addresses (network vs host portions) | [PDF](labs/lab-01-02-ipv4-addressing.pdf) | [`.pkt`](labs/lab-02-ipv4-addressing.pkt) |
+| 3 | Basic switch configuration | [PDF](labs/lab-03-switch-configuration.pdf) | [`.pkt`](labs/lab-03-switch-configuration.pkt) |
+| 4 | Basic router configuration | [PDF](labs/lab-04-router-configuration.pdf) | [`.pkt`](labs/lab-04-router-configuration.pkt) |
+| 5 | Basic subnetting: calculating IPv4 subnets | [PDF](labs/lab-05-subnetting.pdf) | [`.pkt`](labs/lab-05-subnetting.pkt) |
+| 6 | Basic static route configuration | [PDF](labs/lab-06-static-routing.pdf) | [`.pkt`](labs/lab-06-static-routing.pkt) |
+| 7 | Basic RIP configuration | [PDF](labs/lab-07-rip-routing.pdf) | [`.pkt`](labs/lab-07-rip-routing.pkt) |
 
 ## ▶️ Opening the files
 
